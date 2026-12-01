@@ -251,8 +251,8 @@ Aktivitas kelompok tidak diberlakukan pada Pertemuan 15 karena Tugas 15 dikumpul
 2. Jika memakai AI, **cantumkan** pada refleksi tugas:
 
    ```text
-  Deklarasi penggunaan AI: Claude — membantu menyusun draf skenario pengujian;
-  skenario dijalankan dan hasilnya dicatat oleh penulis.
+   Deklarasi penggunaan AI: Claude — membantu menyusun draf skenario pengujian;
+   skenario dijalankan dan hasilnya dicatat oleh penulis.
    ```
 
 3. AI digunakan sebagai **asisten pembelajaran**, bukan sebagai **pengganti pemahaman project**. Anda tetap bertanggung jawab atas dokumentasi dan keakuratan hasil pengujian.
