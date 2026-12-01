@@ -44,7 +44,11 @@
 | 33 | [Pertemuan 14 — `pertemuan-14/14-Pertemuan-14.md`](./pertemuan-14/14-Pertemuan-14.md) | Integrasi fitur, penyempurnaan UI/UX, tata letak responsif, aksesibilitas, candidate release, dan Tugas 14 |
 | 34 | Kode praktikum Pertemuan 14 — [`code/pertemuan-14/`](./code/pertemuan-14/) | `integrasi-uiux-flutter.dart` dan `latihan-integrasi-uiux-flutter.dart` |
 | 35 | Panduan Tugas 14 — [`pertemuan-14/contoh-tugas-14-mahasiswa.md`](./pertemuan-14/contoh-tugas-14-mahasiswa.md) | Kerangka pengumpulan integrasi project dan candidate release |
-| 36 | RPS — acuan mata kuliah | Rencana Pembelajaran Semester, CPMK, Sub-CPMK, indikator, asesmen, dan rubrik project |
+| 36 | [Pertemuan 15 — `pertemuan-15/15-Pertemuan-15.md`](./pertemuan-15/15-Pertemuan-15.md) | Tugas dokumentasi dan pengujian project: pemetaan kebutuhan, catatan test case, bukti pengujian, dan tindak lanjut |
+| 37 | Panduan Tugas 15 — [`pertemuan-15/contoh-tugas-15-mahasiswa.md`](./pertemuan-15/contoh-tugas-15-mahasiswa.md) | Panduan pengumpulan tugas individu melalui branch NIM dan Pull Request |
+| 38 | RPS — acuan mata kuliah | Rencana Pembelajaran Semester, CPMK, Sub-CPMK, indikator, asesmen, dan rubrik project |
+| 39 | [Pertemuan 16 — `pertemuan-16/16-Pertemuan-16.md`](./pertemuan-16/16-Pertemuan-16.md) | UAS: finalisasi dan pengumpulan project individu ke repository kelas, laporan, dokumentasi, serta bukti pengujian |
+| 40 | Panduan Tugas 16 — [`pertemuan-16/contoh-tugas-16-mahasiswa.md`](./pertemuan-16/contoh-tugas-16-mahasiswa.md) | Panduan pengumpulan project akhir individu, laporan, dan bukti pengujian |
 
 ## Referensi dan Materi Pendukung Dart
 
@@ -57,7 +61,7 @@ Dokumentasi resmi Dart disediakan untuk membantu mahasiswa memperdalam topik ter
 | 3–8 | Widget, kebutuhan, UI/UX, navigasi, data lokal, UTS | Menerapkan sintaks Dart pada widget, state, form, navigasi, dan model data sesuai kebutuhan project | [Dart Language Tour](https://dart.dev/guides/language/language-tour) |
 | 9–10 | REST API dan integrasi proses bisnis SI | `Future`, `async`/`await`, package `http`, `Uri`, JSON, parsing, dan request/response | [Async](https://dart.dev/learn/tutorial/async), [Data and JSON](https://dart.dev/learn/tutorial/data-and-json), [Fetch data](https://dart.dev/learn/tutorial/fetch-data) |
 | 11–12 | Fitur perangkat, validasi, dan keamanan | Asynchronous flow, validasi input, permission, dan penggunaan package sesuai kebutuhan | [Error handling](https://dart.dev/learn/tutorial/error-handling) |
-| 13–16 | Testing, project, presentasi, dan UAS | Testing, debugging, refactoring, dokumentasi, dan penguatan konsep yang digunakan project | [Testing](https://dart.dev/learn/tutorial/testing), [Logging](https://dart.dev/learn/tutorial/logging) |
+| 13–16 | Testing, penyelesaian project, dokumentasi, dan UAS | Testing, debugging, refactoring, dokumentasi, dan penguatan konsep yang digunakan project | [Testing](https://dart.dev/learn/tutorial/testing), [Logging](https://dart.dev/learn/tutorial/logging) |
 
 Topik Dart lanjutan, seperti package/library, inheritance, enum, extension, JSON, dan logging, dipelajari hanya jika diperlukan oleh project dan jadwal perkuliahan. Topik di luar RPS dan `TIMELINE.md` tidak menjadi kewajiban mahasiswa.
 
@@ -188,6 +192,21 @@ Topik Dart lanjutan, seperti package/library, inheritance, enum, extension, JSON
 - [Flutter — Accessibility](https://docs.flutter.dev/ui/accessibility) — target sentuh, kontras, dan pembaca layar
 - [Flutter — Build and release](https://docs.flutter.dev/deployment) — build web dan Android untuk keperluan rilis
 - [Semantic Versioning](https://semver.org/) — penomoran versi dan penanda release candidate
+
+### 15-Pertemuan-15.md — Dokumentasi dan Pengujian Project
+
+- [Flutter — Build and release](https://docs.flutter.dev/deployment) — panduan membangun aplikasi untuk target yang didukung
+- [Flutter — Architectural overview](https://docs.flutter.dev/resources/architectural-overview) — hubungan widget, state, dan lapisan aplikasi
+- [GitHub Docs — About READMEs](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) — struktur README yang memudahkan orang lain memahami repository
+- [Make a README](https://www.makeareadme.com/) — contoh bagian README untuk instalasi, penggunaan, dan batasan
+- [Nielsen Norman Group — Usability testing](https://www.nngroup.com/articles/usability-testing-101/) — pengamatan pengguna saat menjalankan tugas
+- [Semantic Versioning](https://semver.org/) — penomoran versi aplikasi
+
+### 16-Pertemuan-16.md — UAS: Finalisasi dan Pengumpulan Project Individu
+
+- [Flutter — Build and release](https://docs.flutter.dev/deployment) — kesiapan build web dan Android untuk rilis final.
+- [Flutter — Architectural overview](https://docs.flutter.dev/resources/architectural-overview) — hubungan widget, state, dan lapisan aplikasi.
+- [Semantic Versioning](https://semver.org/) — penomoran versi aplikasi final.
 
 ### Repositori Kelas
 

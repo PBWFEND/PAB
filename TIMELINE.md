@@ -25,8 +25,8 @@
 | 12 | 2 Des 2026 | CPMK-4 | Validasi dan keamanan praktis | Validasi input, HTTPS, token, permission, secure storage | Security checklist + validasi | Tugas |
 | 13 | 9 Des 2026 | CPMK-4 | Testing, debugging, dan perbaikan | Functional testing, debugging, perbaikan bug | Test case + bug fixes | Praktikum |
 | 14 | 16 Des 2026 | CPMK-5 | Pengembangan dan integrasi project | Integrasi fitur dan penyempurnaan UI/UX | Candidate release | Project |
-| 15 | 23 Des 2026 | CPMK-5 | Presentasi dan demonstrasi project | Demo, presentasi, peer review | Demo + dokumentasi | Presentasi |
-| **16** | **30 Des 2026** | **CPMK-5** | **UAS — Finalisasi, presentasi, dan evaluasi project** | **Presentasi final, demo, evaluasi produk dan laporan** | **Final app + laporan + nilai UAS** | **UAS** |
+| 15 | 23 Des 2026 | CPMK-5 | Dokumentasi dan pengujian project | Penyusunan dokumentasi, pemetaan kebutuhan, catatan pengujian, dan tindak lanjut | Dokumentasi + bukti pengujian + daftar perbaikan | Tugas Project |
+| **16** | **30 Des 2026** | **CPMK-5** | **UAS — Finalisasi dan pengumpulan project individu** | **Finalisasi project dan pengumpulan ke repository kelas** | **Project final + laporan + bukti pengujian + nilai UAS** | **UAS** |
 
 ## SI-VIIA — Sabtu
 
@@ -46,5 +46,5 @@
 | 12 | 5 Des 2026 | CPMK-4 | Validasi dan keamanan praktis | Validasi input, HTTPS, token, permission, secure storage | Security checklist + validasi | Tugas |
 | 13 | 12 Des 2026 | CPMK-4 | Testing, debugging, dan perbaikan | Functional testing, debugging, perbaikan bug | Test case + bug fixes | Praktikum |
 | 14 | 19 Des 2026 | CPMK-5 | Pengembangan dan integrasi project | Integrasi fitur dan penyempurnaan UI/UX | Candidate release | Project |
-| 15 | 26 Des 2026 | CPMK-5 | Presentasi dan demonstrasi project | Demo, presentasi, peer review | Demo + dokumentasi | Presentasi |
-| **16** | **2 Jan 2027** | **CPMK-5** | **UAS — Finalisasi, presentasi, dan evaluasi project** | **Presentasi final, demo, evaluasi produk dan laporan** | **Final app + laporan + nilai UAS** | **UAS** |
+| 15 | 26 Des 2026 | CPMK-5 | Dokumentasi dan pengujian project | Penyusunan dokumentasi, pemetaan kebutuhan, catatan pengujian, dan tindak lanjut | Dokumentasi + bukti pengujian + daftar perbaikan | Tugas Project |
+| **16** | **2 Jan 2027** | **CPMK-5** | **UAS — Finalisasi dan pengumpulan project individu** | **Finalisasi project dan pengumpulan ke repository kelas** | **Project final + laporan + bukti pengujian + nilai UAS** | **UAS** |

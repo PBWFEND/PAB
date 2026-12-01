@@ -63,7 +63,7 @@ timeline
         Minggu 13 : Testing, debugging, dan perbaikan
     section Project
         Minggu 14 : Integrasi project dan penyempurnaan UI/UX (pertemuan ini)
-        Minggu 15 : Presentasi dan demonstrasi
+        Minggu 15 : Tugas dokumentasi, pengujian, dan tindak lanjut
         Minggu 16 : UAS dan evaluasi project
 ```
 

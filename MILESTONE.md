@@ -17,8 +17,8 @@ Milestone disusun berdasarkan [`TIMELINE.md`](./TIMELINE.md), RPS OBE, dan tahap
 | M6 | Fitur perangkat | 11 | 25 Nov 2026 | 28 Nov 2026 | CPMK-3 | Minimal satu fitur perangkat |
 | M7 | Quality dan security | 12–13 | 9 Des 2026 | 12 Des 2026 | CPMK-4 | Test case, security checklist, dan bug fixes |
 | M8 | Candidate release | 14 | 16 Des 2026 | 19 Des 2026 | CPMK-5 | Candidate release |
-| M9 | Presentasi final | 15 | 23 Des 2026 | 26 Des 2026 | CPMK-5 | Demo dan dokumentasi |
-| M10 | UAS / final release | 16 | **30 Des 2026** | **2 Jan 2027** | CPMK-5 | **Final app, laporan, dan UAS** |
+| M9 | Dokumentasi dan pengujian project | 15 | 23 Des 2026 | 26 Des 2026 | CPMK-5 | Dokumentasi penggunaan, pemetaan kebutuhan, catatan pengujian, dan tindak lanjut |
+| M10 | UAS / project individu | 16 | **30 Des 2026** | **2 Jan 2027** | CPMK-5 | **Project final di repository kelas, laporan, dan bukti pengujian** |
 
 ---
 
@@ -158,35 +158,37 @@ Milestone disusun berdasarkan [`TIMELINE.md`](./TIMELINE.md), RPS OBE, dan tahap
 - Fitur project telah terintegrasi.
 - Candidate release dapat diuji oleh pihak lain.
 
-## M9 — Presentasi Final (CPMK-5)
+## M9 — Dokumentasi dan Evaluasi Project (CPMK-5)
 
-**Tujuan:** Mahasiswa mampu mendemonstrasikan aplikasi dan menjelaskan kesesuaian solusi dengan kebutuhan Sistem Informasi.
+**Tujuan:** Mahasiswa mampu mendokumentasikan project, menghubungkan kebutuhan Sistem Informasi dengan implementasi, mencatat hasil pengujian, dan menentukan tindak lanjut secara individu. Tidak ada presentasi atau demonstrasi langsung pada pertemuan ini.
 
 ### Deliverables
-- [ ] Demo aplikasi.
-- [ ] Presentasi arsitektur, fitur, dan keputusan desain.
-- [ ] Dokumentasi penggunaan.
-- [ ] Hasil peer review dan tindak lanjut.
+- [ ] Dokumentasi penggunaan yang menjelaskan prasyarat dan cara menjalankan aplikasi.
+- [ ] Pemetaan kebutuhan ke fitur atau halaman, termasuk keputusan teknis utama.
+- [ ] Catatan test case, hasil aktual, dan bukti pengujian.
+- [ ] Daftar tindak lanjut dan refleksi individu.
 
 ### Kriteria Selesai
-- Demo mengikuti user flow yang telah dirancang.
-- Keputusan teknis dapat dijelaskan berdasarkan kebutuhan.
+- Kebutuhan utama dihubungkan dengan implementasi yang sesuai.
+- Hasil pengujian mencatat skenario dan bukti yang dapat diperiksa.
 - Dokumentasi memungkinkan orang lain menjalankan dan memahami project.
+- Temuan yang belum selesai dicatat sebagai batasan atau tindak lanjut.
 
-## M10 — UAS: Final Release (CPMK-5)
+## M10 — UAS: Pengumpulan Project Individu (CPMK-5)
 
-**Tujuan:** Mahasiswa mampu mempertanggungjawabkan solusi aplikasi bergerak melalui produk, laporan, demonstrasi, dan evaluasi ketercapaian CPMK.
+**Tujuan:** Mahasiswa mampu menghasilkan dan mempertanggungjawabkan solusi aplikasi bergerak melalui project individu, laporan, dokumentasi, dan bukti pengujian yang dikumpulkan pada repository kelas. UAS tidak mencakup presentasi atau demonstrasi langsung.
 
 ### Deliverables
-- [ ] Final app.
-- [ ] Repository dan dokumentasi final.
-- [ ] Laporan project.
-- [ ] Presentasi, demonstrasi, dan refleksi.
+- [ ] Project Flutter final dan kode sumber pada folder individu di repository kelas.
+- [ ] README berisi prasyarat, cara menjalankan, fitur, versi, dan batasan.
+- [ ] Laporan project dengan pemetaan kebutuhan ke fitur dan hasil pengujian.
+- [ ] Bukti pengujian dan refleksi individu.
 
 ### Kriteria Selesai
 - Final app sesuai kebutuhan dan proses bisnis yang ditetapkan.
-- Integrasi, keamanan, dan pengujian terdokumentasi.
-- Mahasiswa dapat menjelaskan manfaat, batasan, dan hasil pengembangan project.
+- Integrasi, keamanan, dan pengujian didukung dokumentasi atau bukti yang dikumpulkan.
+- Berkas project dapat diperiksa dan dijalankan mengikuti petunjuk README.
+- Mahasiswa menjelaskan manfaat, batasan, dan hasil pengembangan melalui laporan tertulis.
 
 ## Catatan
 
