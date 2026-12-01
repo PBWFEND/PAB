@@ -296,7 +296,7 @@ git checkout <nim>
 ```
 
 1. Pastikan berada pada branch `<nim>`, lalu buat folder `tugas-15/`.
-2. Simpan seluruh berkas Tugas 15 di folder tersebut. Jangan menyertakan skrip demo, materi presentasi, atau formulir peer review karena kegiatan tersebut tidak menjadi bagian tugas.
+2. Simpan seluruh berkas yang tercantum pada daftar Tugas 15 di folder tersebut.
 3. Pastikan dokumentasi dan bukti pengujian dapat dibuka serta tidak memuat kredensial atau data pribadi.
 4. Commit dan push:
 
@@ -328,7 +328,7 @@ git checkout <nim>
 | Tindak lanjut dan refleksi | 20% | Temuan diprioritaskan dengan tindakan jelas; refleksi mengacu hasil pemeriksaan | Tindak lanjut dan refleksi tersedia tetapi kurang terperinci | Tindak lanjut atau refleksi bersifat umum | Tidak ada tindak lanjut dan refleksi |
 | Pengumpulan dan deklarasi AI | 10% | Berkas lengkap pada branch NIM dan Pull Request; deklarasi AI dicantumkan bila digunakan | Berkas utama terkumpul dengan kekurangan kecil | Berkas tidak lengkap atau deklarasi yang diwajibkan tidak ada | Tidak dikumpulkan melalui repository kelas |
 
-**Nilai = Σ(bobot × skor) / 4.** Pengumpulan terlambat: pengurangan 1 level rubrik per hari.
+**Nilai = Σ(bobot × skor) / 4.** 
 
 ---
 
