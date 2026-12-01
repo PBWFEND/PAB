@@ -31,11 +31,10 @@
   - [10. Aktivitas Kelompok — Tidak Diberlakukan](#10-aktivitas-kelompok--tidak-diberlakukan)
   - [11. Latihan Individu](#11-latihan-individu)
   - [12. Pemanfaatan AI sebagai Coding Assistant](#12-pemanfaatan-ai-sebagai-coding-assistant)
-  - [13. Kuis Formatif](#13-kuis-formatif)
-  - [14. Keluaran Pembelajaran — Tugas 15](#14-keluaran-pembelajaran--tugas-15)
-  - [15. Rubrik Tugas 15](#15-rubrik-tugas-15)
-  - [16. Verifikasi Project dan Berkas Tugas](#16-verifikasi-project-dan-berkas-tugas)
-  - [17. Persiapan ke Pertemuan 16](#17-persiapan-ke-pertemuan-16)
+  - [13. Keluaran Pembelajaran — Tugas 15](#13-keluaran-pembelajaran--tugas-15)
+  - [14. Rubrik Tugas 15](#14-rubrik-tugas-15)
+  - [15. Verifikasi Project dan Berkas Tugas](#15-verifikasi-project-dan-berkas-tugas)
+  - [16. Persiapan ke Pertemuan 16](#16-persiapan-ke-pertemuan-16)
   - [Referensi Terkait](#referensi-terkait)
   - [Lampiran: Template dan Berkas Pendukung](#lampiran-template-dan-berkas-pendukung)
 
@@ -259,13 +258,7 @@ Aktivitas kelompok tidak diberlakukan pada Pertemuan 15 karena Tugas 15 dikumpul
 
 ---
 
-## 13. Kuis Formatif — Tidak Diberlakukan
-
-Kuis terpisah tidak diberikan pada Pertemuan 15 karena capaian pertemuan ini dinilai melalui Tugas 15: dokumentasi project, catatan pengujian, dan daftar tindak lanjut. Komponen tersebut memberikan bukti langsung bahwa mahasiswa mampu memeriksa serta menjelaskan project yang dikembangkan.
-
----
-
-## 14. Keluaran Pembelajaran — Tugas 15
+## 13. Keluaran Pembelajaran — Tugas 15
 
 **Tugas 15 — Dokumentasi dan Pengujian Project** (dikerjakan dan dikumpulkan secara individu).
 
@@ -309,14 +302,14 @@ git checkout <nim>
 
    ```bash
    git add tugas-15
-  git commit -m "tugas-15: dokumentasi dan pengujian - <nama> <nim>"
+   git commit -m "tugas-15: dokumentasi dan pengujian - <nama> <nim>"
    git push origin <nim>
    ```
 
 5. Buat Pull Request ke `main`:
 
    ```bash
-  gh pr create --base main --head <nim> --title "Tugas 15: Dokumentasi dan Pengujian - <nama> <nim>" --body "Pengumpulan dokumentasi project, catatan pengujian, dan tindak lanjut."
+   gh pr create --base main --head <nim> --title "Tugas 15: Dokumentasi dan Pengujian - <nama> <nim>" --body "Pengumpulan dokumentasi project, catatan pengujian, dan tindak lanjut."
    ```
 
    Jika GitHub CLI tidak tersedia, gunakan **Compare & pull request** dengan `base: main` dan `compare: <nim>`.
@@ -325,7 +318,7 @@ git checkout <nim>
 
 ---
 
-## 15. Rubrik Tugas 15
+## 14. Rubrik Tugas 15
 
 | Kriteria | Bobot | 4 (Sangat Baik) | 3 (Baik) | 2 (Cukup) | 1 (Perlu Bimbingan) |
 |:---------|:-----:|:----------------|:---------|:----------|:--------------------|
@@ -339,7 +332,7 @@ git checkout <nim>
 
 ---
 
-## 16. Verifikasi Project dan Berkas Tugas
+## 15. Verifikasi Project dan Berkas Tugas
 
 Jalankan pemeriksaan pada folder project. Gunakan target yang tersedia dan catat hasil aktualnya:
 
@@ -373,7 +366,7 @@ Periksa kelengkapan dokumen:
 
 ---
 
-## 17. Persiapan ke Pertemuan 16
+## 16. Persiapan ke Pertemuan 16
 
 Pertemuan 16 adalah UAS untuk finalisasi dan pengumpulan project individu ke repository kelas. Hasil pengujian dan daftar tindak lanjut dari Tugas 15 dapat digunakan untuk menentukan perbaikan sebelum pengumpulan akhir.
 
